@@ -1,4 +1,4 @@
-<h1 align="center">🔭 LbcVeille</h1>
+<h1 align="center">LbcVeille</h1>
 
 <p align="center">
   <b>Une veille d'annonces leboncoin qui travaille en arrière-plan, pour vous.</b><br>
@@ -36,21 +36,21 @@
 
 ---
 
-## ✨ L'essentiel
+## L'essentiel
 
 | | |
 |---|---|
-| 🕵️ **Veille continue** | Un service discret démarre avec l'ordinateur et surveille vos recherches, fenêtre fermée. |
-| ⚖️ **Priorités en pourcentage** | Chaque recherche a une importance ; le budget de requêtes (limité pour éviter le blocage) est réparti en conséquence. |
-| 🐢🚀 **Rythme au choix** | *Lent mais sûr*, *Moyen*, *Rapide mais risqué* ou *Personnalisé*. Le rythme ralentit tout seul en cas de blocage. |
-| 🗺️ **Cartes de France** | Toutes les annonces géolocalisées, regroupées par zone, par recherche ou globalement. |
-| 🧾 **Fiches détaillées** | Photos, prix, caractéristiques, description, position : tout ce qu'il faut pour décider sans quitter l'application. |
-| 🔔 **Nouveautés repérées** | Les annonces apparues depuis votre dernière visite sont signalées. |
-| 📤 **Import / export JSON** | Sauvegarde et partage des recherches, avec ou sans leurs résultats. |
-| 📜 **Journal intégré** | Chaque requête, blocage, réglage et mise à jour est consigné et consultable (filtres, téléchargement). |
-| 🔄 **Mises à jour intégrées** | Vérification quotidienne, téléchargement contrôlé par empreinte SHA-256, installation en un clic. |
+| **Veille continue** | Un service discret démarre avec l'ordinateur et surveille vos recherches, fenêtre fermée. |
+| **Priorités en pourcentage** | Chaque recherche a une importance ; le budget de requêtes (limité pour éviter le blocage) est réparti en conséquence. |
+| **Rythme au choix** | *Lent mais sûr*, *Moyen*, *Rapide mais risqué* ou *Personnalisé*. Le rythme ralentit tout seul en cas de blocage. |
+| **Cartes de France** | Toutes les annonces géolocalisées, regroupées par zone, par recherche ou globalement. |
+| **Fiches détaillées** | Photos, prix, caractéristiques, description, position : tout ce qu'il faut pour décider sans quitter l'application. |
+| **Nouveautés repérées** | Les annonces apparues depuis votre dernière visite sont signalées. |
+| **Import / export JSON** | Sauvegarde et partage des recherches, avec ou sans leurs résultats. |
+| **Journal intégré** | Chaque requête, blocage, réglage et mise à jour est consigné et consultable (filtres, téléchargement). |
+| **Mises à jour intégrées** | Vérification quotidienne, téléchargement contrôlé par empreinte SHA-256, installation en un clic. |
 
-## 🖼️ L'application en images
+## L'application en images
 
 <table>
   <tr>
@@ -72,7 +72,7 @@
 
 <sub>Captures réalisées avec des annonces réelles : les photos et les textes appartiennent à leurs auteurs.</sub>
 
-## 🧠 Sous le capot
+## Sous le capot
 
 ```mermaid
 flowchart LR
@@ -117,7 +117,7 @@ deux (jusqu'à ×8) avec une pause, puis remonte progressivement à chaque succ�
 | **Sécurité et confidentialité** | Serveur lié à `127.0.0.1`, liens `https` seulement, identifiants de proxy masqués dans le journal, aucune donnée personnelle envoyée lors de la vérification des mises à jour, aucune coordonnée de vendeur collectée. |
 | **Qualité** | 53 tests automatisés (ordonnancement, validation, API, import/export, journal, concurrence, mises à jour avec serveur de test local), journalisation de chaque action. |
 
-## 📦 Installation
+## Installation
 
 Téléchargez le dernier installeur depuis la page des [**versions**](https://github.com/xaviersanc/lbc-veille-releases/releases/latest) :
 
@@ -134,14 +134,14 @@ service systemd utilisateur sous Linux). Elle se désinstalle à tout moment dep
 
 > « H24 » suppose un ordinateur allumé et non en veille.
 
-## 🔄 Mises à jour
+## Mises à jour
 
 Une fois par jour (désactivable), LbcVeille consulte la dernière version publiée ici. Une bannière apparaît sur le
 tableau de bord ; sous Windows, **Mettre à jour maintenant** télécharge l'installeur, le vérifie, arrête la veille,
 installe en silencieux et la redémarre. Sous Debian/Ubuntu, le paquet est téléchargé et vérifié, puis la commande
 `sudo apt install` est affichée (l'installation demande les droits administrateur).
 
-## ⚠️ Limites et responsabilité
+## Limites et responsabilité
 
 - Le client [`lbc`](https://github.com/etienne-hd/lbc) n'est pas une API officielle : leboncoin peut le bloquer ou
   changer son fonctionnement. Les conditions d'utilisation de leboncoin restreignent l'accès automatisé : usage
